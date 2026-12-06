@@ -15,6 +15,7 @@
         sparkle:shortVersionString="1.8.7"
         sparkle:edSignature="viC9KFVGVu8FsZrrcCVytDM88cCJBHR0Swd6i/krioHkhUlfxGI9/9GOK0JZwVB2hXZPvgUswMGWcMx8spj7DA==" />
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
     </item>
     <item>
       <title>Version 1.8.6</title>
