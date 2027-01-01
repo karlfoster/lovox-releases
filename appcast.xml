@@ -5,6 +5,19 @@
     <description>Latest updates for Lovox</description>
     <language>en</language>
     <item>
+      <title>Version 1.8.29</title>
+      <pubDate>Sat, 02 Jan 2027 00:44:53 +0400</pubDate>
+      <enclosure
+        url="https://github.com/karlfoster/lovox-releases/releases/download/v1.8.29/Lovox-1.8.29.dmg"
+        length="7202271"
+        type="application/octet-stream"
+        sparkle:version="211"
+        sparkle:shortVersionString="1.8.29"
+        sparkle:edSignature="ZvLZWra7G4M6zSPQuLaah6PPDuoZVmOz0VRDb5XxNOzLT3KTYUfeoZ0pDpi+h8X4pzowPzLlnlMB7Lljj6xPBQ==" />
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
+    </item>
+    <item>
       <title>Version 1.8.28</title>
       <pubDate>Wed, 30 Dec 2026 18:57:27 +0400</pubDate>
       <enclosure
